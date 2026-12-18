@@ -1,0 +1,6 @@
+<resources>
+    <style name="LaunchTheme" parent="NormalTheme">
+        <item name="android:windowSplashScreenBackground">@color/canvas_dark</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/mi_mark</item>
+    </style>
+</resources>

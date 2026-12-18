@@ -1,0 +1,12 @@
+<resources>
+    <color name="canvas_dark">#212121</color>
+    <color name="brand">#CF474D</color>
+    <style name="NormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@color/canvas_dark</item>
+        <item name="android:statusBarColor">@color/canvas_dark</item>
+        <item name="android:navigationBarColor">@color/canvas_dark</item>
+    </style>
+    <style name="LaunchTheme" parent="NormalTheme">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+</resources>
